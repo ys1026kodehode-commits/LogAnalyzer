@@ -186,4 +186,6 @@ public class LogManager
             Console.WriteLine("No logs available to determine the most popular log level.");
         }
     }
+
 }
+

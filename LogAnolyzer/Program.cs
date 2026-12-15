@@ -7,20 +7,22 @@ public class LogMainMenu{
     public static void Main(string[] args)
     {
         LogManager manager = new LogManager();
+        LogTester tester = new LogTester();
         manager.LoadLog();
     
         while (true)
         {
             Console.Write("");
-            Console.WriteLine("Please select an option:");
+            Console.WriteLine("Please select an option/If you are unsure or log file is empty, select 7 for Testing Menu:");
             Console.WriteLine("1. View All Logs");
             Console.WriteLine("2. Filter Logs");
             Console.WriteLine("3. Search Messages");
             Console.WriteLine("4. Popular Log Level");
             Console.WriteLine("5. Generate Report");
             Console.WriteLine("6. Clear Report Logs");
-            Console.WriteLine("7. Exit");
-            string choice = Console.ReadLine();
+            Console.WriteLine("7. Testing Menu");
+            Console.WriteLine("8. Exit");
+            string? choice = Console.ReadLine();
             switch (choice)
             {
                 case "1":
@@ -42,6 +44,9 @@ public class LogMainMenu{
                     manager.ClearLogs();
                     break;
                 case "7":
+                    tester.TestingMenu();
+                    break;
+                case "8":
                     Console.WriteLine("Exiting the Log Analyzer. Goodbye!");
                     return;
                 default:
