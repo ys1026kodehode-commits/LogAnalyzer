@@ -3,9 +3,9 @@
 public class LogEntry
 {
 
-    public DateTime Timestamp { get; set; }
-    public string LogLevel { get; set; }
-    public string Message { get; set; }
+    public DateTime Timestamp { get; }
+    public string LogLevel { get; }
+    public string Message { get; }
 
     public LogEntry(DateTime timestamp, string logLevel, string message)
     {
