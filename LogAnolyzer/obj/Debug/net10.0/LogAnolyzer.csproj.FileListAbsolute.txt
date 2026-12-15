@@ -12,3 +12,4 @@
 /Users/arch/Kode rep week /LogAnolyzer/LogAnolyzer/obj/Debug/net10.0/LogAnolyzer.pdb
 /Users/arch/Kode rep week /LogAnolyzer/LogAnolyzer/obj/Debug/net10.0/LogAnolyzer.genruntimeconfig.cache
 /Users/arch/Kode rep week /LogAnolyzer/LogAnolyzer/obj/Debug/net10.0/ref/LogAnolyzer.dll
+/Users/arch/Kode rep week /LogAnolyzer/LogAnolyzer/obj/Debug/net10.0/LogAnolyzer.sourcelink.json

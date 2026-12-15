@@ -13,8 +13,6 @@ public class LogEntry
         LogLevel = logLevel;
         Message = message;
     }
-
-
 }
 
 

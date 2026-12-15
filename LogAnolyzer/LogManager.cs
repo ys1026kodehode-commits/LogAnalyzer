@@ -1,3 +1,4 @@
+
 public class LogManager
 {
     private List<LogEntry> logs = new List<LogEntry>();
@@ -35,7 +36,7 @@ public class LogManager
     {
         Console.WriteLine("Enter a log level to filter (e.g., INFO, WARNING, ERROR):");
 
-        string filter = Console.ReadLine();
+        string filter = Console.ReadLine() ?? string.Empty;
         
                 var filtered = logs.Where(log => log.LogLevel == filter).ToList();
                 if (filtered.Count == 0)
@@ -55,10 +56,19 @@ public class LogManager
     {
         Console.WriteLine("Enter a keyword to search in log messages:");
         
-        string keyword = Console.ReadLine();
+        string keyword = Console.ReadLine() ?? string.Empty;
         
         var searchResults = logs.Where(log => log.Message.Contains(keyword)).ToList();
         
+        if(searchResults.Count == 0)
+        {
+            Console.WriteLine($"No logs found containing the keyword: {keyword}");
+        }
+        else
+        {
+            Console.WriteLine($"Logs containing the keyword '{keyword}':");
+        }
+
         foreach (LogEntry logEntry in searchResults)
         {
             Console.WriteLine($"Timestamp: {logEntry.Timestamp}, Log Level: {logEntry.LogLevel}, Message: {logEntry.Message}");
@@ -78,7 +88,8 @@ public class LogManager
         foreach (var logLevelCount in logLevelCounts)
         {
             Console.WriteLine($"Log Level: {logLevelCount.LogLevel}, Count: {logLevelCount.Count}");
-            File.AppendAllText("LogReport.txt", $"Log Level: {logLevelCount.LogLevel}, Count: {logLevelCount.Count}\n");
+        }
+          //  File.AppendAllText("LogReport.txt", $"Log Level: {logLevelCount.LogLevel}, Count: {logLevelCount.Count}\n");
             string report = "LOG REPORT\n";
             report += $"Total logs: {logs.Count}\n";
             report += $"Report generated: {DateTime.Now}";
@@ -128,7 +139,6 @@ public class LogManager
         
             File.WriteAllText("LogReport.txt", report);
             Console.WriteLine($"Report saved to LogReport.txt");
-        }
     }
     public void ClearLogs()
     {
