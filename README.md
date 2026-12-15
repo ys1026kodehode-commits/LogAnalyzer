@@ -31,10 +31,9 @@ Please select an option/If you are unsure or log file is empty, select 7 for Tes
 2. Filter Logs
 3. Search Messages
 4. Popular Log Level
-5. Generate Report
-6. Clear Report Logs
-7. Testing Menu
-8. Exit
+5. Report Menu
+6. Testing Menu
+7. Exit
 ```
 
 ## ✨ Features
@@ -45,10 +44,9 @@ Please select an option/If you are unsure or log file is empty, select 7 for Tes
 | 2 | **Filter Logs** | Asks for a log level and prints only entries of that level. Shows a message if nothing matches. |
 | 3 | **Search Messages** | Asks for a keyword and prints entries whose message contains it. Shows a message if nothing matches. |
 | 4 | **Popular Log Level** 🆕 | Prints the log level that occurs most often and how many times. |
-| 5 | **Generate Report** | Prints entry counts per log level to the console and saves a report to `LogReport.txt`. |
-| 6 | **Clear Report Logs** | Checks whether `LogReport.txt` is empty; if not, clears it. |
-| 7 | **Testing Menu** 🆕 | Opens a sub-menu for generating random test logs (see [Testing menu](#-testing-menu)). |
-| 8 | **Exit** | Closes the application. |
+| 5 | **Report Menu** | Opens a sub-menu for prints entry counts per log level to the console and saves a report to `LogReport.txt`/ Checks whether `LogReport.txt` is empty; if not, clears it. |
+| 6 | **Testing Menu** 🆕 | Opens a sub-menu for generating random test logs (see [Testing menu](#-testing-menu)). |
+| 7| **Exit** | Closes the application. |
 
 Any other input prints `Invalid choice. Please try again.` and shows the menu again.
 
@@ -89,9 +87,61 @@ dotnet run
 > `TestLog.log` and `LogReport.txt` are opened by **relative path**, so the app must be started from the project folder (the one containing `LogAnolyzer.csproj`). Running the compiled binary from `bin/Debug/net10.0/` will fail because the files are not there.
 > `TestLog.log` must exist at startup. `LogReport.txt` is created by option 5 (Generate Report) and must exist before option 6 (Clear Report Logs) is used; the repository already contains an empty one.
 
+## 🧪 Report menu
+
+Option 5 opens a sub-menu for prints entry counts per log level to the console and saves a report to `LogReport.txt`/ Checks whether `LogReport.txt` is empty; if not, clears it.
+
+```text
+Report Menu:
+1. Generate Report
+2. Clear Report Logs
+3. Back to Main Menu
+```
+## 📝 Report output
+
+Choosing **Generate Report** produces two things.
+
+**Console** — number of entries per log level, in order of first appearance in the file (example for the bundled `TestLog.log`):
+
+```text
+Generating report...
+Log Level Report:
+Log Level: WARNING, Count: 5
+Log Level: INFO, Count: 1
+Log Level: ERROR, Count: 3
+Log Level: DEBUG, Count: 5
+Report saved to LogReport.txt
+```
+
+**`LogReport.txt`** — total count, generation date and time, then the ERROR, WARNING and DEBUG entries (shortened example):
+
+```text
+LOG REPORT
+Total logs: 14
+Report generated: <current date and time>
+
+Error Logs:
+Timestamp: <timestamp>, Message: Random log message 4
+Timestamp: <timestamp>, Message: Random log message 8
+Timestamp: <timestamp>, Message: Random log message 10
+
+
+Warning Logs:
+Timestamp: <timestamp>, Message: Random log message 1
+...
+
+
+Debug Logs:
+Timestamp: <timestamp>, Message: Random log message 6
+...
+```
+
+If a level has no entries, the file says `No error logs found.` / `No warning logs found.` / `No debug logs found.` instead. `INFO` entries are counted in the console summary and in the total, but are not listed in the file. The per-level counts are not written to the file. Date formatting follows the machine's regional settings.
+
+
 ## 🧪 Testing menu
 
-Option 7 opens a sub-menu meant for testing only:
+Option 6 opens a sub-menu meant for testing only:
 
 ```text
 Testing Menu:
@@ -134,46 +184,6 @@ Parsing rules:
 - Lines that do not have three parts or have an unparsable timestamp are **silently skipped**.
 - Entries are kept in file order; they are not sorted by time.
 
-## 📝 Report output
-
-Choosing **Generate Report** produces two things.
-
-**Console** — number of entries per log level, in order of first appearance in the file (example for the bundled `TestLog.log`):
-
-```text
-Generating report...
-Log Level Report:
-Log Level: WARNING, Count: 5
-Log Level: INFO, Count: 1
-Log Level: ERROR, Count: 3
-Log Level: DEBUG, Count: 5
-Report saved to LogReport.txt
-```
-
-**`LogReport.txt`** — total count, generation date and time, then the ERROR, WARNING and DEBUG entries (shortened example):
-
-```text
-LOG REPORT
-Total logs: 14
-Report generated: <current date and time>
-
-Error Logs:
-Timestamp: <timestamp>, Message: Random log message 4
-Timestamp: <timestamp>, Message: Random log message 8
-Timestamp: <timestamp>, Message: Random log message 10
-
-
-Warning Logs:
-Timestamp: <timestamp>, Message: Random log message 1
-...
-
-
-Debug Logs:
-Timestamp: <timestamp>, Message: Random log message 6
-...
-```
-
-If a level has no entries, the file says `No error logs found.` / `No warning logs found.` / `No debug logs found.` instead. `INFO` entries are counted in the console summary and in the total, but are not listed in the file. The per-level counts are not written to the file. Date formatting follows the machine's regional settings.
 
 ## 🗂 Project structure
 
@@ -189,6 +199,7 @@ LogAnolyzer/                 # repository root
     ├── LogManager.cs        # Loading, filtering, searching, reporting
     ├── LogTester.cs         # Testing menu and random log generator
     ├── TestLog.log          # Input log
+    ├── ReportMenu.cs        # Report manager
     ├── LogReport.txt        # Generated report (empty by default)
     └── LogAnolyzer.csproj   # Project file (net10.0)
 ```
@@ -210,6 +221,15 @@ Model of a single entry. The properties are read-only; values are set once throu
 | `Timestamp` | `DateTime` |
 | `LogLevel` | `string` |
 | `Message` | `string` |
+
+### `Report Menu` — `ReportMenu.cs`
+
+| Method | Description |
+|---|---|
+| `ReportMenu1()`| Displays the Report Menu and handles user navigation through the available options.| 
+| `GenerateReport()`| Groups logs by log level, calculates counts, and generates a report containing total logs, generation date, and detailed ERROR, WARNING, and DEBUG entries. Saves the report to LogReport.txt.| 
+| `ClearReportLogs()`| Checks whether LogReport.txt is empty. If not, clears its contents.| 
+| `IsEmptyLogReportFile()`| Reads LogReport.txt and returns true if the file is empty or contains only whitespace. Otherwise, returns false.| 
 
 ### `LogManager` — `LogManager.cs`
 
