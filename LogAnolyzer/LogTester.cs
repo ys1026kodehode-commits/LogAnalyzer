@@ -1,5 +1,5 @@
 using System;
-public class LogTester
+public class LogTester // FOR TESTING PURPOSES ONLY
 {
     public void TestingMenu() // FOR TESTING PURPOSES ONLY
     {

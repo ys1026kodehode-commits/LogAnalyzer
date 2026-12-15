@@ -30,6 +30,7 @@ public class ReportMenu{
     }
     public void GenerateReport()
     {
+        Console.WriteLine($"-----------------------------------------------------");
         Console.WriteLine("Generating report...");
         
         var logLevelCounts = logs.GroupBy(log => log.LogLevel)
