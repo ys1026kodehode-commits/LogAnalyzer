@@ -26,6 +26,7 @@ public class LogManager
     }
     public void ViewAllLogs()
     {
+        Console.WriteLine($"-----------------------------------------------------");
         Console.WriteLine("All Logs:");
         
         foreach (LogEntry logEntry in logs)
@@ -36,13 +37,15 @@ public class LogManager
     
     public void FilterLogs()
     {
-        Console.WriteLine("Enter a log level to filter (e.g., INFO, WARNING, ERROR):");
+        Console.WriteLine($"-----------------------------------------------------");
+        Console.WriteLine("Enter a log level to filter (INFO, WARNING, ERROR, DEBUG):");
 
         string filter = Console.ReadLine() ?? string.Empty;
         
                 var filtered = logs.Where(log => log.LogLevel == filter).ToList();
                 if (filtered.Count == 0)
                 {
+                    Console.WriteLine($"-----------------------------------------------------");
                     Console.WriteLine($"No logs found for Log Level: {filter}");
                 }
                 else
@@ -56,6 +59,7 @@ public class LogManager
 
     public void SearchMessages()
     {
+        Console.WriteLine($"-----------------------------------------------------");
         Console.WriteLine("Enter a keyword to search in log messages:");
         
         string keyword = Console.ReadLine() ?? string.Empty;
@@ -64,10 +68,12 @@ public class LogManager
         
         if(searchResults.Count == 0)
         {
+            Console.WriteLine($"-----------------------------------------------------");
             Console.WriteLine($"No logs found containing the keyword: {keyword}");
         }
         else
         {
+            Console.WriteLine($"-----------------------------------------------------");
             Console.WriteLine($"Logs containing the keyword '{keyword}':");
         }
 
@@ -179,6 +185,7 @@ public class LogManager
 
         if (mostPopularLogLevel != null)
         {
+            Console.WriteLine($"-----------------------------------------------------");
             Console.WriteLine($"Most popular log level: {mostPopularLogLevel.Key} with {mostPopularLogLevel.Count()} occurrences.");
         }
         else

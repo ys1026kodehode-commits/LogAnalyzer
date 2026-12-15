@@ -1,14 +1,2 @@
-2026-12-11 19:57:21|WARNING|Random log message 1
-2026-12-13 03:07:21|INFO|Random log message 2
-2026-12-15 12:13:21|WARNING|Random log message 3
-2026-12-14 20:21:21|ERROR|Random log message 4
-2026-12-09 23:30:21|WARNING|Random log message 5
-2026-12-08 17:31:21|DEBUG|Random log message 6
-2026-12-10 12:08:21|DEBUG|Random log message 7
-2026-12-10 02:55:21|ERROR|Random log message 8
-2026-12-13 16:48:21|DEBUG|Random log message 9
-2026-12-13 14:26:21|ERROR|Random log message 10
-2026-12-14 10:49:21|WARNING|Random log message 11
-2026-12-10 18:46:21|DEBUG|Random log message 12
-2026-12-11 16:35:21|WARNING|Random log message 13
-2026-12-15 00:26:21|DEBUG|Random log message 14
+2026-12-09 19:01:06|INFO|Random log message server 1
+2026-12-11 17:17:06|INFO|Random log message database 2

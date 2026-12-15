@@ -5,6 +5,7 @@ public class LogTester
     {
         while (true)
         {
+            Console.WriteLine($"-----------------------------------------------------");
             Console.WriteLine("Testing Menu:");
             Console.WriteLine("1. Generate Random Logs");
             Console.WriteLine("2. Clear Test Log File");
@@ -14,6 +15,7 @@ public class LogTester
             switch (choice)
             {
                 case "1":
+                    Console.WriteLine($"-----------------------------------------------------");
                     Console.WriteLine("Enter the number of random logs to generate:");
                     if (int.TryParse(Console.ReadLine(), out int numberOfLogs))
                     {

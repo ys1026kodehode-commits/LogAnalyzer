@@ -12,7 +12,7 @@ public class LogMainMenu{
     
         while (true)
         {
-            Console.Write("");
+            Console.Write("-------------------- Log Analyzer -------------------\n");
             Console.WriteLine("Please select an option/If you are unsure or log file is empty, select 7 for Testing Menu:");
             Console.WriteLine("1. View All Logs");
             Console.WriteLine("2. Filter Logs");
