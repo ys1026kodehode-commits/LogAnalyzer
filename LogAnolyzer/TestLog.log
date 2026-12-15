@@ -1,0 +1,8 @@
+2026-12-10 |INFO| Application started
+2026-12-11 |WARNING| Memory usage is above 75%
+2026-12-12 |ERROR| Database connection failed
+2026-12-13 |INFO| User logged in
+2026-12-14 |ERROR| File not found
+2026-12-15 |DEBUG| Checking system status
+2026-12-16 |WARNING| Disk space running low
+2026-12-17 |INFO| Application stopped
