@@ -1,5 +1,5 @@
-
-
+// LogEntry.cs
+// Represents a single log entry with timestamp, log level, and message.
 public class LogEntry
 {
 
