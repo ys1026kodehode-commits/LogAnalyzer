@@ -6,6 +6,7 @@ public class LogManager
     
     public void LoadLog()
     {
+        logs.Clear();
         string[] log1 = File.ReadAllLines("TestLog.log");
         foreach (string log in log1)
         {
@@ -138,7 +139,7 @@ public class LogManager
             }
 
         
-            File.WriteAllText("LogReport.txt", report);
+            File.WriteAllText("LogReport.txt", report.ToString());
             Console.WriteLine($"Report saved to LogReport.txt");
     }
     public void ClearLogs()

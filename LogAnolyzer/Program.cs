@@ -7,6 +7,7 @@ public class LogMainMenu{
     public static void Main(string[] args)
     {
         LogManager manager = new LogManager();
+        manager.LoadLog();
     
         while (true)
         {
@@ -22,23 +23,18 @@ public class LogMainMenu{
             switch (choice)
             {
                 case "1":
-                    manager.LoadLog();
                     manager.ViewAllLogs();
                     break;
                 case "2":
-                    manager.LoadLog();
                     manager.FilterLogs();
                     break;
                 case "3":       
-                    manager.LoadLog();
                     manager.SearchMessages();
                     break;
                 case "4":
-                    manager.LoadLog();
                     manager.GenerateReport();
                     break;
                 case "5":
-                    manager.LoadLog();
                     manager.ClearLogs();
                     break;
                 case "6":
