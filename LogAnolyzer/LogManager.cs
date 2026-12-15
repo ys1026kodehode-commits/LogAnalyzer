@@ -170,4 +170,20 @@ public class LogManager
         }
 
     }
+
+    public void mostpopularLogLevel()
+    {
+        var mostPopularLogLevel = logs.GroupBy(log => log.LogLevel)
+                                      .OrderByDescending(group => group.Count())
+                                      .FirstOrDefault();
+
+        if (mostPopularLogLevel != null)
+        {
+            Console.WriteLine($"Most popular log level: {mostPopularLogLevel.Key} with {mostPopularLogLevel.Count()} occurrences.");
+        }
+        else
+        {
+            Console.WriteLine("No logs available to determine the most popular log level.");
+        }
+    }
 }

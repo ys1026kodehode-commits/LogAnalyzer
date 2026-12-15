@@ -16,9 +16,10 @@ public class LogMainMenu{
             Console.WriteLine("1. View All Logs");
             Console.WriteLine("2. Filter Logs");
             Console.WriteLine("3. Search Messages");
-            Console.WriteLine("4. Generate Report");
-            Console.WriteLine("5. Clear Report Logs");
-            Console.WriteLine("6. Exit");
+            Console.WriteLine("4. Popular Log Level");
+            Console.WriteLine("5. Generate Report");
+            Console.WriteLine("6. Clear Report Logs");
+            Console.WriteLine("7. Exit");
             string choice = Console.ReadLine();
             switch (choice)
             {
@@ -32,12 +33,15 @@ public class LogMainMenu{
                     manager.SearchMessages();
                     break;
                 case "4":
-                    manager.GenerateReport();
+                    manager.mostpopularLogLevel();
                     break;
                 case "5":
-                    manager.ClearLogs();
+                    manager.GenerateReport();
                     break;
                 case "6":
+                    manager.ClearLogs();
+                    break;
+                case "7":
                     Console.WriteLine("Exiting the Log Analyzer. Goodbye!");
                     return;
                 default:
