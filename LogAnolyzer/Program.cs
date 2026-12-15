@@ -1,4 +1,6 @@
-﻿using System;
+﻿// <summary>
+// This is the main entry point for the Log Analyzer application.
+using System;
 
 public class LogMainMenu{
     
