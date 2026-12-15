@@ -148,7 +148,7 @@ public class LogManager
             File.WriteAllText("LogReport.txt", report.ToString());
             Console.WriteLine($"Report saved to LogReport.txt");
     }
-    public void ClearLogs()
+    public void ClearReportLogs()
     {
         if(IsEmptyLogReportFile())
         {

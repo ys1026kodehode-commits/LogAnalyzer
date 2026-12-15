@@ -8,6 +8,7 @@ public class LogMainMenu{
     {
         LogManager manager = new LogManager();
         LogTester tester = new LogTester();
+        ReportMenu reportMenu = new ReportMenu();
         manager.LoadLog();
     
         while (true)
@@ -18,10 +19,9 @@ public class LogMainMenu{
             Console.WriteLine("2. Filter Logs");
             Console.WriteLine("3. Search Messages");
             Console.WriteLine("4. Popular Log Level");
-            Console.WriteLine("5. Generate Report");
-            Console.WriteLine("6. Clear Report Logs");
-            Console.WriteLine("7. Testing Menu");
-            Console.WriteLine("8. Exit");
+            Console.WriteLine("5. Report Menu");
+            Console.WriteLine("6. Testing Menu");
+            Console.WriteLine("7. Exit");
             string? choice = Console.ReadLine();
             switch (choice)
             {
@@ -38,15 +38,12 @@ public class LogMainMenu{
                     manager.mostpopularLogLevel();
                     break;
                 case "5":
-                    manager.GenerateReport();
+                    reportMenu.ReportMenu1();
                     break;
                 case "6":
-                    manager.ClearLogs();
-                    break;
-                case "7":
                     tester.TestingMenu();
                     break;
-                case "8":
+                case "7":
                     Console.WriteLine("Exiting the Log Analyzer. Goodbye!");
                     return;
                 default:
