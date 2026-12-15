@@ -1,4 +1,5 @@
-
+// LogManager.cs
+// Manages log entries, including loading, viewing, filtering, searching, generating reports, and clearing logs.
 public class LogManager
 {
     private List<LogEntry> logs = new List<LogEntry>();
