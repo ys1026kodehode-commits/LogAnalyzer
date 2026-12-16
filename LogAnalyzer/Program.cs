@@ -1,5 +1,4 @@
-﻿// <summary>
-// This is the main entry point for the Log Analyzer application.
+﻿// This is the main entry point for the Log Analyzer application.
 using System;
 
 public class LogMainMenu{
@@ -45,7 +44,7 @@ public class LogMainMenu{
                     tester.TestingMenu();
                     break;
                 case "7":
-                    Console.WriteLine("Exiting the Log Analyzer. Goodbye!");
+                    Console.WriteLine("Exiting the Log Analyzer. Good luck <3");
                     return;
                 default:
                     Console.WriteLine("Invalid choice. Please try again.");

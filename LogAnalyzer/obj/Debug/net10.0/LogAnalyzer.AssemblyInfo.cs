@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LogAnalyzer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b07af9497e45f6f2b38ca7df52926c20a85ad089")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e8d0560cde03b0e7a376cd2f661a907e7b85404")]
 [assembly: System.Reflection.AssemblyProductAttribute("LogAnalyzer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LogAnalyzer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

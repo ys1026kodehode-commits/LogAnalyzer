@@ -1,5 +1,5 @@
 using System;
-public class ReportMenu{   
+public class ReportMenu{   // Class to handle the report menu functionality
  private List<LogEntry> logs;
 
     public ReportMenu(List<LogEntry> logs)

@@ -1,0 +1,15 @@
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/bin/Debug/net10.0/LogAnalyzer
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/bin/Debug/net10.0/LogAnalyzer.deps.json
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/bin/Debug/net10.0/LogAnalyzer.runtimeconfig.json
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/bin/Debug/net10.0/LogAnalyzer.dll
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/bin/Debug/net10.0/LogAnalyzer.pdb
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/LogAnalyzer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/LogAnalyzer.AssemblyInfoInputs.cache
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/LogAnalyzer.AssemblyInfo.cs
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/LogAnalyzer.csproj.CoreCompileInputs.cache
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/LogAnalyzer.sourcelink.json
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/LogAnalyzer.dll
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/refint/LogAnalyzer.dll
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/LogAnalyzer.pdb
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/LogAnalyzer.genruntimeconfig.cache
+/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/Debug/net10.0/ref/LogAnalyzer.dll

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/arch/ANALYZER/LogAnalyzer/LogAnalyzer/LogAnalyzer.csproj",
+      "projectUniqueName": "/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/LogAnalyzer.csproj",
       "projectName": "LogAnalyzer",
-      "projectPath": "/Users/arch/ANALYZER/LogAnalyzer/LogAnalyzer/LogAnalyzer.csproj",
+      "projectPath": "/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/LogAnalyzer.csproj",
       "packagesPath": "/Users/arch/.nuget/packages/",
-      "outputPath": "/Users/arch/ANALYZER/LogAnalyzer/LogAnalyzer/obj/",
+      "outputPath": "/Users/arch/ANALYZER/Analyzer CORRECT/LogAnalyzer/LogAnalyzer/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/arch/.nuget/NuGet/NuGet.Config"

@@ -1,5 +1,5 @@
 using System;
-public class LogStat
+public class LogStat // Class to handle the statistics menu functionality
 {
     private List<LogEntry> logs;
 
