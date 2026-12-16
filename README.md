@@ -82,8 +82,8 @@ Date formatting follows the machine's regional settings.
 ### Run
 
 ```bash
-git clone https://github.com/ys1026kodehode-commits/LogAnolyzer.git
-cd LogAnolyzer/LogAnolyzer
+git clone https://github.com/ys1026kodehode-commits/LogAnalyzer.git
+cd LogAnalyzer/LogAnalyzer
 dotnet run
 ```
 ### ⚠️ How to use 
@@ -97,7 +97,7 @@ https://github.com/user-attachments/assets/898d20a4-a500-4049-89e0-a48d2aa29952
 
 
 > [!IMPORTANT]
-> `TestLog.log` and `LogReport.txt` are opened by **relative path**, so the app must be started from the project folder (the one containing `LogAnolyzer.csproj`). Running the compiled binary from `bin/Debug/net10.0/` will fail because the files are not there.
+> `TestLog.log` and `LogReport.txt` are opened by **relative path**, so the app must be started from the project folder (the one containing `LogAnalyzer.csproj`). Running the compiled binary from `bin/Debug/net10.0/` will fail because the files are not there.
 > `TestLog.log` must exist at startup. `LogReport.txt` must exist before **Clear Report Logs** is used (it is created by **Generate Report**; the repository already contains one).
 
 ## 📊 Statistics menu
@@ -225,12 +225,12 @@ Parsing rules:
 ## 🗂 Project structure
 
 ```text
-LogAnolyzer/                 # repository root
+LogAnalyzer/                 # repository root
 ├── README.md
 ├── docs/
 │   ├── planproj.md          # project plan / assignment checklist
 │   └── reflection.md        # reflection on the development process and AI
-└── LogAnolyzer/             # project folder (run dotnet from here)
+└── LogAnalyzer/             # project folder (run dotnet from here)
     ├── Program.cs           # Entry point and main menu loop
     ├── LogEntry.cs          # Log entry model
     ├── LogManager.cs        # Loading, viewing, filtering, searching
@@ -239,7 +239,7 @@ LogAnolyzer/                 # repository root
     ├── LogTester.cs         # Testing menu and random log generator
     ├── TestLog.log          # Input log
     ├── LogReport.txt        # Generated report
-    └── LogAnolyzer.csproj   # Project file (net10.0)
+    └── LogAnalyzer.csproj   # Project file (net10.0)
 ```
 
 `bin/` and `obj/` inside the project folder are build output, not source.
