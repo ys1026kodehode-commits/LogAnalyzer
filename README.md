@@ -331,13 +331,4 @@ Helper for testing only (the methods are marked that way in the code).
 - [`docs/planproj.md`](docs/planproj.md) — project plan and assignment requirements
 - [`docs/reflection.md`](docs/reflection.md) — reflection on the development process
 
-## 🎓 Learning objectives
 
-Developed as part of the Kodehode C# Basic course. Topics practiced:
-
-- Classes, objects and encapsulation
-- Working with collections
-- Reading and writing text files
-- Using LINQ for filtering, grouping and selecting data
-- Methods and return values
-- Handling user input in a console interface
