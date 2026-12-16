@@ -86,11 +86,9 @@ git clone https://github.com/ys1026kodehode-commits/LogAnolyzer.git
 cd LogAnolyzer/LogAnolyzer
 dotnet run
 ```
-<div align="center">
-### **How to use**
-</div>
+### ⚠️ How to use 
 
-https://github.com/user-attachments/assets/39dddad5-14f9-42d8-8b78-95b9cdae0c23
+[Analyzer Demo](https://github.com/user-attachments/assets/39dddad5-14f9-42d8-8b78-95b9cdae0c23)
 
 > [!IMPORTANT]
 > `TestLog.log` and `LogReport.txt` are opened by **relative path**, so the app must be started from the project folder (the one containing `LogAnolyzer.csproj`). Running the compiled binary from `bin/Debug/net10.0/` will fail because the files are not there.
