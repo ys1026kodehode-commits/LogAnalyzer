@@ -37,6 +37,11 @@ Please select an option/If you are unsure or log file is empty, select 7 for Tes
 6. Testing Menu
 7. Exit
 ```
+<div align="center">
+🚀 How to use it 🚀
+
+https://github.com/user-attachments/assets/c83980ad-6063-4d22-91e6-46b86e69e99f
+</div>
 
 > [!NOTE]
 > The hint line in the program says "select 7 for Testing Menu", but the Testing Menu is option **6**; option 7 is Exit.
