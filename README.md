@@ -88,12 +88,7 @@ dotnet run
 ```
 ### ⚠️ How to use 
 
-[Analyzer Demo]()
-
-
-
-
-
+[Analyzer Demo](https://github.com/user-attachments/assets/42dfa438-06e5-42b3-8267-52609606ee23)
 
 
 > [!IMPORTANT]
