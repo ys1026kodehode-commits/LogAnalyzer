@@ -88,9 +88,11 @@ dotnet run
 ```
 ### ⚠️ How to use 
 
+[Analyzer Demo](https://app.jottacloud.com/s/4999a765e3b3e4644b092f08a784cddb32f)
+
+https://github.com/user-attachments/assets/898d20a4-a500-4049-89e0-a48d2aa29952
 
 
-[Analyzer Demo]
 
 
 
