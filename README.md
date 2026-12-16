@@ -38,9 +38,9 @@ Please select an option/If you are unsure or log file is empty, select 7 for Tes
 7. Exit
 ```
 <div align="center">
-🚀 How to use it 🚀
+# 🛠 How to use 
 
-https://github.com/user-attachments/assets/c83980ad-6063-4d22-91e6-46b86e69e99f
+#### https://github.com/user-attachments/assets/c83980ad-6063-4d22-91e6-46b86e69e99f
 </div>
 
 > [!NOTE]
