@@ -1,6 +1,11 @@
 using System;
 public class ReportMenu{   
- private List<LogEntry> logs = new List<LogEntry>();
+ private List<LogEntry> logs;
+
+    public ReportMenu(List<LogEntry> logs)
+    {
+        this.logs = logs;
+    }
     public void ReportMenu1()
     {
         while (true)

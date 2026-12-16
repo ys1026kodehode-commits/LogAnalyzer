@@ -8,7 +8,8 @@ public class LogMainMenu{
     {
         LogManager manager = new LogManager();
         LogTester tester = new LogTester();
-        ReportMenu reportMenu = new ReportMenu();
+        ReportMenu reportMenu = new ReportMenu(manager.GetLogs());
+        LogStat logStat = new LogStat(manager.GetLogs());
         manager.LoadLog();
     
         while (true)
@@ -18,7 +19,7 @@ public class LogMainMenu{
             Console.WriteLine("1. View All Logs");
             Console.WriteLine("2. Filter Logs");
             Console.WriteLine("3. Search Messages");
-            Console.WriteLine("4. Popular Log Level");
+            Console.WriteLine("4. Log Statistics");
             Console.WriteLine("5. Report Menu");
             Console.WriteLine("6. Testing Menu");
             Console.WriteLine("7. Exit");
@@ -35,7 +36,7 @@ public class LogMainMenu{
                     manager.SearchMessages();
                     break;
                 case "4":
-                    manager.mostpopularLogLevel();
+                    logStat.StatisticMenu();
                     break;
                 case "5":
                     reportMenu.ReportMenu1();
