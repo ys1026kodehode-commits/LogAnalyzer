@@ -37,11 +37,6 @@ Please select an option/If you are unsure or log file is empty, select 7 for Tes
 6. Testing Menu
 7. Exit
 ```
-<div align="center">
-# 🛠 How to use 
-</div>
-https://github.com/user-attachments/assets/c83980ad-6063-4d22-91e6-46b86e69e99f
-
 
 > [!NOTE]
 > The hint line in the program says "select 7 for Testing Menu", but the Testing Menu is option **6**; option 7 is Exit.
@@ -91,6 +86,11 @@ git clone https://github.com/ys1026kodehode-commits/LogAnolyzer.git
 cd LogAnolyzer/LogAnolyzer
 dotnet run
 ```
+<div align="center">
+#How to USE
+</div>
+
+https://github.com/user-attachments/assets/39dddad5-14f9-42d8-8b78-95b9cdae0c23
 
 > [!IMPORTANT]
 > `TestLog.log` and `LogReport.txt` are opened by **relative path**, so the app must be started from the project folder (the one containing `LogAnolyzer.csproj`). Running the compiled binary from `bin/Debug/net10.0/` will fail because the files are not there.
